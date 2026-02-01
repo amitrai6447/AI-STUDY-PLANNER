@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dashboard | AI Study Planner</title>
+  <link rel="stylesheet" href="dashboard.css" />
+</head>
+<body>
+  <div class="header">
+  <h1>📘 Study Dashboard</h1>
+
+  <div class="menu">
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+
+    <div id="profileMenu" class="profile-menu">
+      <p class="profile-name" onclick="window.location.href='profile.html'">
+  Profile
+</p>
+
+      <button onclick="logout()">Logout</button>
+    </div>
+  </div>
+</div>
+
+  
+  <div class="card">
+    <input type="text" id="subject" placeholder="Subject" />
+    <input type="number" id="duration" placeholder="Duration (min)" />
+    <button onclick="addTask()">Add Task</button>
+  </div>
+
+ 
+  <div class="card">
+    <h3>Daily Progress</h3>
+    <div class="progress-container">
+      <div id="progressBar">0%</div>
+    </div>
+  </div>
+  <div class="card">
+  <h3>Progress Chart</h3>
+  <canvas id="progressChart"></canvas>
+</div>
+
+
+ 
+  <div class="card">
+    <h3>Your Tasks</h3>
+    <ul id="taskList"></ul>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+
+  <script src="dashboard.js"></script>
+
+  <canvas id="progressChart" width="300" height="300"></canvas>
+
+</body>
+</html>
